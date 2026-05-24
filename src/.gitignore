@@ -1,0 +1,15 @@
+# зависимости
+node_modules
+
+# сборка проекта
+dist
+
+# Android Capacitor
+android/.gradle
+android/app/build
+
+# переменные окружения
+.env
+
+# системные файлы
+.DS_Store
